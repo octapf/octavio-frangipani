@@ -62,7 +62,7 @@ const Main = () => {
 						</p>
 						<p>
 							<em className='fas fa-phone'></em>{' '}
-							<a href='tel:+34722696514'>+34 722 69 65 14</a>
+							<a href='tel:+5491139131406'>+54 9 11 3913 1406</a>
 						</p>
 
 						<p>
